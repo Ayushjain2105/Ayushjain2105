@@ -1,16 +1,36 @@
-## Hi there 👋
+<h1 align="center">Hey, I'm Ayush Jain 👋</h1>
 
-<!--
-**Ayushjain2105/Ayushjain2105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Electronics × AI × Curiosity
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+ECE Undergraduate '27 | Exploring AI, Agentic Systems
+& the Engineering Behind Intelligent Technologies.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 About Me
+
+- 🎓 Electronics & Communication Engineering
+- 🤖 Exploring Artificial Intelligence & Agentic AI
+- 🔬 Interested in Computer Vision and Edge AI
+- ⚡ Building projects at the intersection of
+  Electronics and Software
+- 🌱 Learning, experimenting and building.
+
+### ⚙️ Tech Stack
+
+Python • C • MATLAB • Verilog • Linux
+Git • GitHub • Embedded Systems
+
+### 🔭 Currently Exploring
+
+LLMs | RAG | MCP | Multi-Agent Systems
+Computer Vision | Edge AI
+
+### 🤝 Connect With Me
+
+[LinkedIn](https://linkedin.com/in/ayush-jain-b819b0294)
+[GitHub](https://github.com/Ayushjain2105)
